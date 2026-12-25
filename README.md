@@ -1,5 +1,7 @@
 # The time-stationary and Palm inter-arrival times of a Markov-modulated Poisson process need not be ordered
 
+Zenodo: [doi:10.5281/zenodo.24069918](https://doi.org/10.5281/zenodo.24069918) (all versions).
+
 Yitzchak Shmalo
 
 For an irreducible Markov-modulated Poisson process (MMPP) with generator Q, arrival-rate matrix D and C = Q - D,
