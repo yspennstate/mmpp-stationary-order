@@ -27,7 +27,7 @@ The paper shows that the conjecture is false.
 
 ## Files
 
-- `paper/main.pdf`, `paper/main.tex`: the paper.
+- [`paper/main.pdf`](paper/main.pdf) ([Zenodo version](https://doi.org/10.5281/zenodo.24143527)), `paper/main.tex`: the paper.
 - `code/checks.py`: every number in the paper. It has two parts.
   - Exact uniformization certificates for the 12-state and 24-state cycles, using `fractions.Fraction`.
   - Numerical checks: the cosine family and its threshold n >= 12, the square-wave Cox process, random reversible
